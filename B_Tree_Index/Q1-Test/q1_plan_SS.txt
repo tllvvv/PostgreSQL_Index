@@ -1,0 +1,5 @@
+ Seq Scan on netflix_titles  (cost=0.00..814.09 rows=1 width=23) (actual time=0.013..1.530 rows=1 loops=1)
+   Filter: (title = 'Ganglands'::text)
+   Rows Removed by Filter: 8806
+ Planning Time: 0.063 ms
+ Execution Time: 1.546 ms

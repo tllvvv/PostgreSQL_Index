@@ -1,0 +1,4 @@
+ Index Scan using title_idx on netflix_titles  (cost=0.29..8.30 rows=1 width=23) (actual time=0.022..0.023 rows=1 loops=1)
+   Index Cond: (title = 'Ganglands'::text)
+ Planning Time: 0.066 ms
+ Execution Time: 0.037 ms
