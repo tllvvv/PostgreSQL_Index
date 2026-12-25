@@ -1,0 +1,5 @@
+ Seq Scan on netflix_titles  (cost=0.00..836.11 rows=560 width=25) (actual time=0.029..1.893 rows=560 loops=1)
+   Filter: ((release_year > 2014) AND (release_year < 2016))
+   Rows Removed by Filter: 8247
+ Planning Time: 0.076 ms
+ Execution Time: 1.932 ms

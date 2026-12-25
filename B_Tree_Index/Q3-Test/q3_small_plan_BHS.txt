@@ -1,0 +1,7 @@
+ Bitmap Heap Scan on netflix_titles  (cost=17.64..772.99 rows=913 width=25) (actual time=0.117..0.758 rows=912 loops=1)
+   Recheck Cond: ((release_year >= 2014) AND (release_year <= 2015))
+   Heap Blocks: exact=432
+   ->  Bitmap Index Scan on release_year_idx  (cost=0.00..17.42 rows=913 width=0) (actual time=0.056..0.056 rows=912 loops=1)
+         Index Cond: ((release_year >= 2014) AND (release_year <= 2015))
+ Planning Time: 0.132 ms
+ Execution Time: 0.813 ms
