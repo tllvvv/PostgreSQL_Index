@@ -1,0 +1,5 @@
+ Seq Scan on netflix_titles  (cost=0.00..814.09 rows=1156 width=23) (actual time=0.016..2.024 rows=1130 loops=1)
+   Filter: (title ~~ 'The%'::text)
+   Rows Removed by Filter: 7677
+ Planning Time: 0.088 ms
+ Execution Time: 2.088 ms

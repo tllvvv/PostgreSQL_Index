@@ -1,0 +1,7 @@
+ Bitmap Heap Scan on netflix_titles  (cost=35.91..782.43 rows=1156 width=23) (actual time=0.182..0.767 rows=1130 loops=1)
+   Filter: (title ~~ 'The%'::text)
+   Heap Blocks: exact=384
+   ->  Bitmap Index Scan on title_idx  (cost=0.00..35.62 rows=1134 width=0) (actual time=0.123..0.123 rows=1130 loops=1)
+         Index Cond: ((title ~>=~ 'The'::text) AND (title ~<~ 'Thf'::text))
+ Planning Time: 0.120 ms
+ Execution Time: 0.836 ms
