@@ -1,0 +1,12 @@
+ show_id |                                                                         description                                                                         
+---------+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+ s87     | A hiking trip into the wild turns into a desperate bid for survival for five friends on the run from a mysterious shooter.
+ s104    | A family faces destruction in a long-running conflict between communities that pits relatives against each other amid attacks and reprisals.
+ s149    | When a family run barber shop in the heart of Lagos is threatened by real estate developers, they'll do whatever it takes to stay in business.
+ s186    | They were the bad boys of hockey — a team bought by a man with mob ties, run by his 17-year-old son, and with a rep for being as violent as they were good.
+ s198    | It's a whole new world for Arlo and his one-of-a kind pals when they set out to restore a run-down New York City neighborhood — and make it their own.
+ s218    | After running away from home in search of movie stardom, a village girl rises to become a prominent sex symbol.
+ s232    | Desperate to save his ailing mother, 11-year-old Gunner runs away from home on a quest to find a mythic figure rumored to have the power to cheat death.
+ s233    | Pat Sajak and Vanna White host one of TV's most popular, long-running game shows, where players spin a wheel for prizes and solve mystery phrases.
+ s250    | With his parents and all 10 sisters in tow, Lincoln Loud heads to Scotland and learns that royalty runs in the family in this global musical journey!
+ s271    | An American tourist goes on the run in Greece after a tragic accident plunges him into a political conspiracy that makes him a target for assassination.

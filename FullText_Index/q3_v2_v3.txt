@@ -1,0 +1,12 @@
+ show_id |                                                                      description                                                                       
+---------+--------------------------------------------------------------------------------------------------------------------------------------------------------
+ s3      | To protect his family from a powerful drug lord, skilled thief Mehdi and his expert team of robbers are pulled into a violent and deadly turf war.
+ s13     | After most of her family is murdered in a terrorist bombing, a young woman is unknowingly lured into joining the very group that killed them.
+ s29     | A family’s idyllic suburban life shatters when an alien force invades their home, and as they struggle to convince others of the deadly threat.
+ s85     | Twins are reunited as a good-hearted female gangster and her uptight rich sister take on family, crime, cops and all of the trouble that follows them.
+ s104    | A family faces destruction in a long-running conflict between communities that pits relatives against each other amid attacks and reprisals.
+ s119    | When the daughter of a wealthy family returns from college, she gets a frosty welcome from her brother, who has problems – and plans – of his own.
+ s129    | When a detective investigates the death of his ex-lover's grandfather, he uncovers secrets about the tycoon's manipulative family.
+ s138    | When Mick "Crocodile" Dundee and his family land in Los Angeles, they soon learn some lessons about American life in this comedy sequel.
+ s149    | When a family run barber shop in the heart of Lagos is threatened by real estate developers, they'll do whatever it takes to stay in business.
+ s171    | The world and culture of rap song topics such as race, violence, police, family and sex are examined by hip-hop performers from both coasts.

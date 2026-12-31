@@ -1,0 +1,5 @@
+ show_id |                                                                       description                                                                       
+---------+---------------------------------------------------------------------------------------------------------------------------------------------------------
+ s2431   | An intrepid high schooler in Sacramento undergoes the trials of love, family and self-discovery as she dreams of escaping to college on the East Coast.
+ s3076   | A figure skating Olympic hopeful struggles to balance love, family and fragile mental health as her dream of winning takes a dizzying hold.
+ s8429   | Brave people get onstage to read hilarious and humiliating tales of gawky teenage love, family dysfunction and other stories from their younger years.

@@ -1,0 +1,12 @@
+ show_id |                                                                       description                                                                        
+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ s232    | Desperate to save his ailing mother, 11-year-old Gunner runs away from home on a quest to find a mythic figure rumored to have the power to cheat death.
+ s250    | With his parents and all 10 sisters in tow, Lincoln Loud heads to Scotland and learns that royalty runs in the family in this global musical journey!
+ s580    | A cop-turned-bounty hunter runs into trouble as he races from New York to Los Angeles with a fugitive accountant who embezzled millions from the mob.
+ s896    | After waking up in a cryogenic unit, Liz fights to survive and remember who she is before her oxygen runs out.
+ s1632   | A wrong turn in the woods becomes a fight for her life when a career-seeking college student runs into two outlaw brothers looking to cook up trouble.
+ s1652   | Unhappy over her mom’s new relationship, a now-teenage Kate runs away and lands at the North Pole, where a naughty elf is plotting to cancel Christmas.
+ s2177   | When their leader is captured by an extremist organization, a special forces team stages a perilous rescue mission as time runs out.
+ s2235   | At a resort getaway, the fate of two couples collides when a wife unexpectedly runs into an old flame as he hesitates to propose to his girlfriend.
+ s3017   | A jobless slacker finds himself beyond busy after he runs over the Easter Bunny and has to take over the rabbit's duties so the holiday can continue.
+ s3341   | To keep the boys in line, student council president Misaki runs the school with an iron fist – while secretly working as a waitress at a maid café.

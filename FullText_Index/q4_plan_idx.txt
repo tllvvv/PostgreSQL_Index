@@ -1,0 +1,7 @@
+ Bitmap Heap Scan on netflix_titles  (cost=13.05..153.72 rows=44 width=152) (actual time=0.027..0.089 rows=45 loops=1)
+   Recheck Cond: (fts @@ '''cat'''::tsquery)
+   Heap Blocks: exact=41
+   ->  Bitmap Index Scan on inx_fts  (cost=0.00..13.04 rows=44 width=0) (actual time=0.016..0.016 rows=45 loops=1)
+         Index Cond: (fts @@ '''cat'''::tsquery)
+ Planning Time: 0.112 ms
+ Execution Time: 0.109 ms

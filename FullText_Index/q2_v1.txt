@@ -1,0 +1,12 @@
+ show_id |                                                                       description                                                                        
+---------+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ s439    | A businessman returns home to Nigeria and falls in love with a friend's sister despite his family’s plan for him to marry a politician’s daughter.
+ s534    | A Haredi family living in an ultra-Orthodox neighborhood of Jerusalem reckons with love, loss and the doldrums of daily life.
+ s857    | When his son is diagnosed with sickle cell disease, a man and his family struggle to face a new reality as they rediscover their shared love.
+ s886    | When a housewife's picture-perfect life comes crashing down, she finds solace and hope through cooking, family and love.
+ s986    | A 30-year-old who's never taken the traditional path to love is tutored by her friends and family before reconnecting with her high school crush.
+ s1238   | New student Acha falls for Iqbal, a high-achieving student who's torn between love and family pressure.
+ s1373   | A street dog is taken in by a young couple, and the family pit becomes an instant accomplice as she adjusts to her new, loving home.
+ s1462   | In a small fishing town, three teenage girls from blue-collar families navigate life and love while working in a pizza parlor.
+ s1475   | Wealthy and spoiled, a young man finds something to fight for when he falls in love with an environmental activist protesting his family's business.
+ s1493   | The eight close-knit siblings of the Bridgerton family look for love and happiness in London high society. Inspired by Julia Quinn's bestselling novels.

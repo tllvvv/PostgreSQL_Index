@@ -1,0 +1,5 @@
+ Seq Scan on netflix_titles  (cost=0.00..814.09 rows=44 width=152) (actual time=0.100..3.022 rows=45 loops=1)
+   Filter: (fts @@ '''cat'''::tsquery)
+   Rows Removed by Filter: 8762
+ Planning Time: 0.117 ms
+ Execution Time: 3.038 ms
